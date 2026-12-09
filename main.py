@@ -1,9 +1,9 @@
 from pathlib import Path
 
 LINE = (
-    "My fourteen-pound, notched-ear orange tabby hauls the damp dish sponge "
-    "upstairs at 4:12 a.m., drops it on my pillow, and yowls like he caught "
-    "a rabbit until I tell him he's a good hunter."
+    "My fifteen-pound, snaggletoothed calico stole my ergonomic chair in 2023, "
+    "hisses if I touch the armrest, and uses the $80 cat bed I bought to bribe "
+    "her strictly as a step stool to climb back up."
 )
 
 
